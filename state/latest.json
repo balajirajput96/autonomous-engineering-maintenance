@@ -17,9 +17,9 @@
     "non_clean": 24,
     "unknown": 1
   },
-  "cycle": 630,
+  "cycle": 631,
   "errors": [],
-  "finished_at": "2026-12-29T23:38:59.337105+00:00",
+  "finished_at": "2026-12-30T06:25:54.005317+00:00",
   "max_cycles": 2400,
   "mode": "diagnostics-first",
   "open_pr_count": 470,
@@ -7422,6 +7422,6 @@
     }
   ],
   "repository_count": 267,
-  "started_at": "2026-12-29T23:36:19.361745+00:00",
+  "started_at": "2026-12-30T06:23:03.563969+00:00",
   "status": "completed"
 }
