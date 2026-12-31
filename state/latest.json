@@ -17,9 +17,9 @@
     "non_clean": 24,
     "unknown": 1
   },
-  "cycle": 634,
+  "cycle": 635,
   "errors": [],
-  "finished_at": "2026-12-31T02:43:21.938767+00:00",
+  "finished_at": "2026-12-31T10:54:35.568272+00:00",
   "max_cycles": 2400,
   "mode": "diagnostics-first",
   "open_pr_count": 470,
@@ -1080,7 +1080,7 @@
       "base_sha": "e2e3241ff763a617dd2db38ae74434fe1f978fc6",
       "category": "conflicting",
       "checks": {
-        "checks": 3,
+        "checks": 0,
         "failures": 0,
         "pending": 0
       },
@@ -7422,6 +7422,6 @@
     }
   ],
   "repository_count": 267,
-  "started_at": "2026-12-31T02:40:53.975901+00:00",
+  "started_at": "2026-12-31T10:52:26.032077+00:00",
   "status": "completed"
 }
